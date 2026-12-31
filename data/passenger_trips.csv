@@ -1,0 +1,28 @@
+trip_id,trip_date,route_id,route_name,bus_id,passenger_count,ticket_revenue
+1,2026-01-01,R01,Esplanade to Howrah,B101,120,2400
+2,2026-01-01,R02,Howrah to Salt Lake,B102,95,1900
+3,2026-01-01,R03,Sealdah to Garia,B103,140,2800
+4,2026-01-02,R01,Esplanade to Howrah,B101,135,2700
+5,2026-01-02,R02,Howrah to Salt Lake,B102,110,2200
+6,2026-01-02,R03,Sealdah to Garia,B103,125,2500
+7,2026-01-03,R01,Esplanade to Howrah,B101,150,3000
+8,2026-01-03,R02,Howrah to Salt Lake,B102,105,2100
+9,2026-01-03,R03,Sealdah to Garia,B103,160,3200
+10,2026-02-01,R01,Esplanade to Howrah,B101,145,2900
+11,2026-02-01,R02,Howrah to Salt Lake,B102,115,2300
+12,2026-02-01,R03,Sealdah to Garia,B103,155,3100
+13,2026-02-02,R01,Esplanade to Howrah,B101,160,3200
+14,2026-02-02,R02,Howrah to Salt Lake,B102,125,2500
+15,2026-02-02,R03,Sealdah to Garia,B103,170,3400
+16,2026-02-03,R01,Esplanade to Howrah,B101,155,3100
+17,2026-02-03,R02,Howrah to Salt Lake,B102,130,2600
+18,2026-02-03,R03,Sealdah to Garia,B103,180,3600
+19,2026-03-01,R01,Esplanade to Howrah,B101,170,3400
+20,2026-03-01,R02,Howrah to Salt Lake,B102,135,2700
+21,2026-03-01,R03,Sealdah to Garia,B103,190,3800
+22,2026-03-02,R01,Esplanade to Howrah,B101,175,3500
+23,2026-03-02,R02,Howrah to Salt Lake,B102,140,2800
+24,2026-03-02,R03,Sealdah to Garia,B103,200,4000
+25,2026-03-03,R01,Esplanade to Howrah,B101,180,3600
+26,2026-03-03,R02,Howrah to Salt Lake,B102,145,2900
+27,2026-03-03,R03,Sealdah to Garia,B103,210,4200
